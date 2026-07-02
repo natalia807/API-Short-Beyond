@@ -1,0 +1,18 @@
+{
+  "info": {
+    "_postman_id": "26e8a6da-78ef-446c-8a96-eaeac26c35aa",
+    "name": "ShortBeyond",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "42124099"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}

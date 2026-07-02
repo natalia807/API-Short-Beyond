@@ -1,0 +1,15 @@
+info:
+  name: Criar novo Link
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: http://localgost:3333/api/links
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
