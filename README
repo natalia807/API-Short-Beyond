@@ -1,0 +1,34 @@
+# Short Beyond - Automação de Testes com Playwright 🚀
+
+Este repositório contém o projeto de automação de testes para a aplicação **Short Beyond**. O foco principal deste projeto é ir "além da interface", combinando testes de API rápidos e robustos com boas práticas de arquitetura de software (Service Objects, Factories e Clean Code).
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+*   **[Playwright](https://playwright.dev/):** Framework de automação para testes de ponta a ponta (E2E) e APIs.
+*   **JavaScript (ES6+):** Linguagem base para escrita dos scripts.
+*   **Node.js:** Ambiente de execução.
+
+---
+
+## 📐 Arquitetura do Projeto
+
+O projeto adota padrões de design para garantir manutenibilidade e reutilização de código:
+
+*   **Service Objects (Camada Service):** Abstrai as requisições HTTP (`POST`, `GET`, etc.) isolando as rotas da API dos arquivos de teste.
+*   **Factories:** Centraliza a criação de massa de dados dinâmicas (como geração de usuários) para garantir que os testes sejam independentes.
+*   **E2E/Specs:** Arquivos de testes estruturados com cenários de caminho feliz e validações de exceção (campos obrigatórios, regras de negócio).
+
+```text
+📂 playwright
+ ├── 📂 e2e
+ │    └── 📂 auth
+ │         ├── register.spec.js   # Testes da API de Cadastro
+ │         └── login.spec.js      # Testes da API de Login
+ └── 📂 support
+      ├── 📂 factories
+      │    └── user.js            # Fábrica de massa de dados (getUser)
+      └── 📂 services
+           ├── register.js        # Métodos HTTP para cadastro
+           └── login.js           # Métodos HTTP para autenticação
