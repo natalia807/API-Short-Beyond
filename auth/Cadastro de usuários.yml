@@ -5,7 +5,16 @@ info:
 
 http:
   method: POST
-  url: http://localhost:3333/auth/register
+  url: http://localhost:3333/api/auth/register
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Natália",
+        "email": "natalia@email.com",
+        "password": "123456"
+
+      }
   auth: inherit
 
 settings:

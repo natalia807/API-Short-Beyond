@@ -5,7 +5,17 @@ info:
 
 http:
   method: POST
-  url: http://localgost:3333/api/links
+  url: http://localhost:3333/api/links
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMDFLV0VaTk4zTjhRUllGN04xMkNaQUoxVEsiLCJleHAiOjE3ODMwMDk4NDUsImlhdCI6MTc4MjkyMzQ0NX0.-SUL03pYWHziOIBfaItAZ7KyZj3Mwmc3y2I64LIBP34
+  body:
+    type: json
+    data: |-
+      {
+        "original_url": "https://www.instagram.com/nataliamgss",
+        "title": "Meu Instagram"
+      }
   auth: inherit
 
 settings:
